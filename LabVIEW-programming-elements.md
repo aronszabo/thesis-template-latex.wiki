@@ -8,7 +8,6 @@ From the symbolic execution point of view, VIs (Virtual Instruments) can be trea
 
 # Controls and indicators
 
-![](http://www.ni.com/images/gettingstarted/neutral/lv_env_2.gif)
 
 * Controls are going to be the inputs of our program. Their data type can be chosen as one of the basic types, clusters (similar to struct), or objects. In the case of symbolic execution, we are going to stick to the basic types. 
 * Indicators are the outputs of the program.
@@ -24,7 +23,11 @@ This section will describe, how the native blocks of LabVIEW NXG will be planned
 
 This palette contains the basic programming elements of LabVIEW.
 
-### For Loop
-### While Loop
-### Case Structure
-
+### For Loop, While Loop, Case Structure
+The case structure will simply be interpreted as an IF statement, and loops can also be handled as an IF-GOTO structure. Most of the cases, for loops run a fixed number of iterations, which means there will be no symbolic variable in the loop condition.
+### Event loop and timer blocks
+**TODO further investigation**  
+TODO EVENT LOOP. Timer blocks can be ignored by symbolic execution most of the time.
+### Select
+Based on a boolean value, it passes the corresponding wire through. It will not be a forking statement, since both branches will be executed by the processing of the select block.
+### Feedback node
