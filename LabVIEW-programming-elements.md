@@ -14,5 +14,9 @@ From the symbolic execution point of view, VIs (Virtual Instruments) can be trea
 * Indicators are the outputs of the program.
 
 # Wires 
-* Instruction blocks use wires to pass data to each other. They are similar to variables in text-based languages, but they also define order of execution between blocks. Since each wire is going to represent a new variable in the program, the symbolic executor will have to deal with lots of unnamed variables.
+Instruction blocks use wires to pass data to each other. They are similar to variables in text-based languages, but they also define order of execution between blocks. Since each wire is going to represent a new variable in the program, the symbolic executor will have to deal with lots of unnamed variables.
+
+# Types of blocks
+
+##  
 
