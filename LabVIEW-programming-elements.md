@@ -67,19 +67,19 @@ These can be calculated, or approximated.
 I feel, implementing these would be too difficult for this project.
 ## Analysis
 
-![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv3.png)
-
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv4.png)
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv5.png)
 
 ### Signal processing, control
 When possible, use an approximate value.
 ## Hardware interfaces
 
-![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv5.png)
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv6.png)
 Black box, use expected vaules
 ## Data communication
 
-![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv6.png)
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv7.png)
 ### Tag
 Something like global variable, use expected value
 ### Internet
@@ -92,15 +92,15 @@ Since it behaves like a global variable, they cannot be implemented in symbolic 
 
 ## Storage
 
-![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv7.png)
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv8.png)
 Black box
 ## User interface
-![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv8.png)
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv9.png)
 ### Dialogs
 These might be handled as program inputs (which button is pressed)
 ### Events
 ???
 ## Interop
-![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv9.png)
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv10.png)
 
 Black box
