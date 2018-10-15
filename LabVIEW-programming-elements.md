@@ -1,6 +1,6 @@
 # Dataflow programming
 
-
+The main challenge in symbolic executing dataflow programs is assigning execution order to the instruction blocks. Since there is likely to be one or more parallel parts in the program, which have a non-deterministic execution order, converting them to a sequence of instructions is not a trivial question.
 
 # VIs
 
@@ -14,4 +14,5 @@ From the symbolic execution point of view, VIs (Virtual Instruments) can be trea
 * Indicators are the outputs of the program.
 
 # Wires 
-* Instruction blocks use wires to pass data to each other. They are similar to variables in text-based languages, but . Since each wire is going to represent a new variable in the program, 
+* Instruction blocks use wires to pass data to each other. They are similar to variables in text-based languages, but they also define order of execution between blocks. Since each wire is going to represent a new variable in the program, the symbolic executor will have to deal with lots of unnamed variables.
+
