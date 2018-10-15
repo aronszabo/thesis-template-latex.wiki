@@ -18,7 +18,12 @@ Instruction blocks use wires to pass data to each other. They are similar to var
 
 # Types of blocks
 
+This section will describe, how the native blocks of LabVIEW NXG will be planned or expected to behave during symbolic execution.
+
 ##  Program flow
+
+This palette contains the basic programming elements of LabVIEW.
+
 ### For Loop
 ### While Loop
 ### Case Structure
