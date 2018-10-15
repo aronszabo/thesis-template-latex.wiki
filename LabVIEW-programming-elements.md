@@ -18,5 +18,8 @@ Instruction blocks use wires to pass data to each other. They are similar to var
 
 # Types of blocks
 
-##  
+##  Program flow
+### For Loop
+### While Loop
+### Case Structure
 
