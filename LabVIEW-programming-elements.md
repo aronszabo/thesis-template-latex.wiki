@@ -31,3 +31,54 @@ TODO EVENT LOOP. Timer blocks can be ignored by symbolic execution most of the t
 ### Select
 Based on a boolean value, it passes the corresponding wire through. It will not be a forking statement, since both branches will be executed by the processing of the select block.
 ### Feedback node
+
+## Data types
+### Constants
+These will be the fix parameters of the program.
+### Numeric
+Basic math operations, like addition and subtraction will be easy to handle. Complex numbers can be treated as a struct. For Random Number block, we can assign a fix expected value, like 0.5 (or can be treated like an input).
+### String
+These are basic string operations, like in any other programming language.
+### Array
+### Cluster
+Like struct
+### Error
+Special cluster, with error information (error code, decription)
+### Timestamp, Path, Waveform, Classes, Variant
+
+### Comparison
+## Math
+Mathematical functions
+### Numeric, Comparison
+These are the same operations as in Data types.
+### Exponential, trigonometric, hyperbolic trigonometric
+These can be calculated, or approximated.
+### Matrix
+2D double array operations
+
+### Fitting, linear algebra, special functions, statistics, probability, interpolation, integral differentation, formula, geometry, BLAS, polynomial, optimization, ODE
+I feel, implementing these would be too difficult for this project.
+## Analysis
+### Signal processing, control
+When possible, use an approximate value.
+## Hardware interfaces
+Black box, use expected vaules
+## Data communication
+### Tag
+Something like global variable, use expected value
+### Internet
+Black box
+### Compatibility (network stream)
+Black box
+## Queue, notifier
+Since it behaves like a global variable, they cannot be implemented in symbolic execution.
+
+## Storage
+Black box
+## User interface
+### Dialogs
+These might be handled as program inputs (which button is pressed)
+### Events
+???
+## Interop
+Black box
