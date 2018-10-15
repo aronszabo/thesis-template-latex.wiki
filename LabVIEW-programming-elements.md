@@ -21,6 +21,8 @@ This section will describe, how the native blocks of LabVIEW NXG will be planned
 
 ##  Program flow
 
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv1.png)
+
 This palette contains the basic programming elements of LabVIEW.
 
 ### For Loop, While Loop, Case Structure
@@ -33,6 +35,8 @@ Based on a boolean value, it passes the corresponding wire through. It will not 
 ### Feedback node
 
 ## Data types
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv2.png)
 ### Constants
 These will be the fix parameters of the program.
 ### Numeric
@@ -48,6 +52,9 @@ Special cluster, with error information (error code, decription)
 
 ### Comparison
 ## Math
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv3.png)
+
 Mathematical functions
 ### Numeric, Comparison
 These are the same operations as in Data types.
@@ -59,26 +66,41 @@ These can be calculated, or approximated.
 ### Fitting, linear algebra, special functions, statistics, probability, interpolation, integral differentation, formula, geometry, BLAS, polynomial, optimization, ODE
 I feel, implementing these would be too difficult for this project.
 ## Analysis
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv3.png)
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv4.png)
+
 ### Signal processing, control
 When possible, use an approximate value.
 ## Hardware interfaces
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv5.png)
 Black box, use expected vaules
 ## Data communication
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv6.png)
 ### Tag
 Something like global variable, use expected value
 ### Internet
 Black box
 ### Compatibility (network stream)
 Black box
-## Queue, notifier
+### Queue, notifier
+
 Since it behaves like a global variable, they cannot be implemented in symbolic execution.
 
 ## Storage
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv7.png)
 Black box
 ## User interface
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv8.png)
 ### Dialogs
 These might be handled as program inputs (which button is pressed)
 ### Events
 ???
 ## Interop
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv9.png)
+
 Black box
