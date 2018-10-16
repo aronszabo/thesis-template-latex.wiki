@@ -37,6 +37,7 @@ Based on a boolean value, it passes the corresponding wire through. It will not 
 ## Data types
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv2.png)
+
 ### Constants
 These will be the fix parameters of the program.
 ### Numeric
@@ -76,6 +77,7 @@ When possible, use an approximate value.
 ## Hardware interfaces
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv6.png)
+
 Black box, use expected vaules
 ## Data communication
 
@@ -93,6 +95,7 @@ Since it behaves like a global variable, they cannot be implemented in symbolic 
 ## Storage
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv8.png)
+
 Black box
 ## User interface
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv9.png)
