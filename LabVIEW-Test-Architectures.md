@@ -6,3 +6,6 @@ A testing solution following the xUnit test patterns consists of test suites, te
 
 Symbolic execution can be used to provide inputs for test cases, creating as many test cases as necessary, and asserting outputs from execution with these inputs.
 
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_testsuite.png)
+
+An example of a unit test in LabVIEW
