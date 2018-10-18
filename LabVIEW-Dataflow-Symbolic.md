@@ -8,6 +8,7 @@
 * INPUT: A
 * OUTPUTS: D, F
 
+
     (B,C) = VI1(A)
     D = VI2(B)
     E = VI3(A)
