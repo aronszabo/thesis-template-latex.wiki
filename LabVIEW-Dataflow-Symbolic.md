@@ -5,8 +5,8 @@
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_serialize2.png)
 
-* INPUT: A
-* OUTPUTS: D, F
+    INPUT: A
+    OUTPUTS: D, F
 
 
     (B,C) = VI1(A)
