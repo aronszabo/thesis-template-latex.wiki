@@ -1,3 +1,18 @@
+# Serial execution of parallel programs
+
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_serialize1.png)
+
+![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_serialize2.png)
+
+INPUT: A
+OUTPUTS: D, F
+
+    (B,C) = VI1(A)
+    D = VI2(B)
+    E = VI3(A)
+    F = VI4(C,E)
+
 # Examples
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_exp.png)
