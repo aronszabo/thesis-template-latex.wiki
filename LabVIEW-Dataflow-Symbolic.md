@@ -14,7 +14,7 @@
     E = VI3(A)
     F = VI4(C,E)
 
-When there are no global variables used, the parallel program can be converted to a sequence of execution. **PROOF NEEDED**
+When there are no global variables used, the parallel program can be converted to a sequence of execution. A G program cannot contain a wire cycle (only through feedback nodes), thus the nodes form a directed acyclic graph, which will have a topological ordering. 
 
 # Examples
 
