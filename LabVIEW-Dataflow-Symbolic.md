@@ -16,6 +16,8 @@
 
 When there are no global variables used (the data is only passed through wires), the parallel program can be converted to a sequence of execution. A G program cannot contain a wire cycle (except with feedback nodes), thus the nodes form a directed acyclic graph, which will have a topological ordering. 
 
+When two or more topological ordering exist, it may be worth to choose the one that has forking statements later in the execution, to reduce execution time. 
+
 # Examples
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_exp.png)
