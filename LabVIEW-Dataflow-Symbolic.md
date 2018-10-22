@@ -39,5 +39,7 @@ This program converted to an algorithm using a controlflow paradigm:
     W5 = SR1
     N = W5
 
+As seen, during serialization, single wires can be seen as seperate variables (and later be simplified); programming structures are subdiagrams, which will be processed recursively (and at the upper level, as a single node).
+
 
 **To be continued...**
