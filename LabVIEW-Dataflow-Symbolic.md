@@ -26,5 +26,18 @@ Take a look at this simple LabVIEW program, it raises the first number to the po
 
 This program converted to an algorithm using a controlflow paradigm:
 
+    INPUTS: B, E
+    OUTPUT: N
+
+    W1 = 1
+    SR1 = W1
+    REPEAT E TIMES:
+        W2 = B
+        W3 = SR1
+        W4 = W2 * W3
+        SR1 = W4
+    W5 = SR1
+    N = W5
+
 
 **To be continued...**
