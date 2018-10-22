@@ -14,6 +14,8 @@
     E = VI3(A)
     F = VI4(C,E)
 
+When there are no global variables used, the parallel program can be converted to a sequence of execution. **PROOF NEEDED**
+
 # Examples
 
 ![](http://home.sch.bme.hu/~sa/img/szakdolgozat/lv_exp.png)
