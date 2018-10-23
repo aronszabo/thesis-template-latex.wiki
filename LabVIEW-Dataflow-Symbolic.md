@@ -31,11 +31,14 @@ This program converted to an algorithm using a controlflow paradigm:
 
     W1 = 1
     SR1 = W1
-    REPEAT E TIMES:
-        W2 = B
+    T1 = B
+    I = 0
+    WHILE I < E:
+        W2 = T1
         W3 = SR1
         W4 = W2 * W3
         SR1 = W4
+        I = I + 1
     W5 = SR1
     N = W5
 
